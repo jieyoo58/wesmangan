@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="keywords" content="wes mangan, contact, restaurant review, customer feedback, Kedah food" />
+<meta name="description" content="Get in touch with Wes Mangan to schedule reviews or provide feedback." />
+<meta name="author" content="Group Project Team" />
+<title>Wes Mangan - Contact Us</title>
+<link rel="stylesheet" type="text/css" href="style/contactstyle.css" />
+</head>
+
+<body>
+<div id="main-wrapper">
+
+<div class="header-banner-container">
+<img src="images/hb1.png" alt="Wes Mangan Food Corporate Banner" class="main-header-banner" />
+</div>
+
+
+<div class="nav-bar">
+<a href="index.html" class="nav-link-item">Home</a>
+<a href="aboutus.html" class="nav-link-item">About Us</a>
+
+<div class="dropdown">
+<button class="dropbtn">Restaurant ▼</button>
+<div class="dropdown-content">
+<a href="smt.html">Sedap Mee Tarik</a>
+<a href="kaknor.html">Kak Nor Mee Celup</a>
+<a href="baeshake.html">Baeshake</a>
+<a href="tehyeish.html">Tehyeish</a>
+<a href="nasiky.html">Nasi Kandar Yasmeen</a>
+<a href="ali.html">Ali's Western</a>
+<a href="mykori.html">MyKori</a>
+<a href="sushi.html">Sushi YA</a>
+<a href="din.html">Briyani Talam Hyderabad 2</a>
+<a href="udang.html">Nasi Ayam Panggang Abah</a>
+</div>
+</div>
+
+<a href="group.html" class="nav-link-item">Our Group</a>
+<a href="gallery.html" class="nav-link-item">Gallery</a>
+<a href="contact.html" class="nav-link-item active">Contact Us</a>
+<span id="live-clock-display"></span>
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+function startLiveClock() {
+var clockElement = document.getElementById('live-clock-display');
+if (!clockElement) return;
+var now = new Date();
+var hours = now.getHours();
+var minutes = now.getMinutes();
+var seconds = now.getSeconds();
+var ampm = hours >= 12 ? 'PM' : 'AM';
+hours = hours % 12;
+hours = hours ? hours : 12;
+if (minutes < 10) minutes = '0' + minutes;
+if (seconds < 10) seconds = '0' + seconds;
+var timeString = hours + ':' + minutes + ':' + seconds + ' ' + ampm;
+var day = now.getDate();
+var month = now.getMonth() + 1;
+var year = now.getFullYear();
+if (day < 10) day = '0' + day;
+if (month < 10) month = '0' + month;
+var dateString = day + '/' + month + '/' + year;
+clockElement.innerHTML = dateString + ' | ' + timeString;
+setTimeout(startLiveClock, 1000);
+}
+window.onload = function() {
+startLiveClock();
+};
+//]]>
+</script>
+
+
+<div class="contact-section-container">
+<div class="contact-content-card">
+
+<div class="card-banner-frame">
+<img src="images/c1.jpg" alt="Contact Us Banner" />
+</div>
+
+<h2 class="contact-main-heading">CONTACT US</h2>
+<div class="header-divider-dots">••••••</div>
+
+<p class="contact-intro-narrative">
+Want your establishment featured in our curated selections? Reach out to our review panel directly through our corporate channels below.
+</p>
+
+<div class="contact-methods-row">
+<div class="contact-info-card">
+<div class="contact-card-icon">📞</div>
+<h3 class="contact-card-title">WHATSAPP US</h3>
+<p class="contact-card-detail"><a href="https://wa.me/60167797836" target="_blank">+60167797836</a></p>
+<p class="contact-card-detail"><a href="https://wa.me/601151112575" target="_blank">+601151112575</a></p>
+</div>
+
+<div class="contact-info-card">
+<div class="contact-card-icon">✉</div>
+<h3 class="contact-card-title">EMAIL US</h3>
+<p class="contact-card-detail"><a href="mailto:najihahhussin58@gmail.com">wesmangan@gmail.com</a></p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="disclaimer-area">
+<p class="copyright-text">© 2026 Wes Mangan. All Rights Reserved.</p>
+<p class="disclaimer-text">
+<strong>Disclaimer:</strong> This website is not the official website of Wes Mangan. 
+This website was developed for the purpose of IML254 Group Assignment
+</p>
+<p class="meta-info">
+Recommended Browser: Google Chrome, Mozilla Firefox | Resolution: 1920x1080 | Last Update: June 21, 2026
+</p>
+</div>
+
+</div>
+</body>
+</html>

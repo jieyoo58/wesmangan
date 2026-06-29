@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="keywords" content="wes mangan, food, restaurant, traditional cuisine, Kedah" />
+<meta name="description" content="Wes Mangan 10 top restaurant in Kedah." />
+<meta name="author" content="Najihah Hussin, Zarith Sofea Kamarul Azwan, Nur Shuhadah Nor Azlan, Noor Fashah Aiyuni Noor Shah" />
+<title>Wes Mangan - Gallery </title>
+<link rel="stylesheet" type="text/css" href="style/gallerystyle.css" />
+</head>
+
+
+<body>
+<div id="main-wrapper">
+<div class="header-banner-container">
+<img src="images/hb1.png" alt="Wes Mangan Food Corporate Banner" class="main-header-banner" />
+</div>
+
+
+<div class="nav-bar">
+<a href="index.html" class="nav-link-item ">Home</a>
+<a href="aboutus.html" class="nav-link-item">About Us</a>
+<div class="dropdown">
+<button class="dropbtn">Restaurant ▼</button>
+<div class="dropdown-content">
+<a href="smt.html">Sedap Mee Tarik</a>
+<a href="kaknor.html">Kak Nor Mee Celup</a>
+<a href="baeshake.html">Baeshake</a>
+<a href="tehyeish.html">Tehyeish</a>
+<a href="nasiky.html">Nasi Kandar Yasmeen</a>
+<a href="ali.html">Ali's Western</a>
+<a href="mykori.html">MyKori</a>
+<a href="sushi.html">Sushi YA</a>
+<a href="din.html">Briyani Talam Hyderabad 2</a>
+<a href="udang.html">Nasi Ayam Panggang Abah</a>
+</div>
+</div>
+
+<a href="group.html" class="nav-link-item">Our Group</a>
+<a href="gallery.html" class="nav-link-item active">Gallery</a>
+<a href="contact.html" class="nav-link-item">Contact Us</a>
+<span id="live-clock-display"></span>
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+function startLiveClock() {
+var clockElement = document.getElementById('live-clock-display');
+if (!clockElement) return;
+var now = new Date();
+var hours = now.getHours();
+var minutes = now.getMinutes();
+var seconds = now.getSeconds();
+var ampm = hours >= 12 ? 'PM' : 'AM';
+hours = hours % 12;
+hours = hours ? hours : 12;
+if (minutes < 10) minutes = '0' + minutes;
+if (seconds < 10) seconds = '0' + seconds;
+var timeString = hours + ':' + minutes + ':' + seconds + ' ' + ampm;
+var day = now.getDate();
+var month = now.getMonth() + 1;
+var year = now.getFullYear();
+if (day < 10) day = '0' + day;
+if (month < 10) month = '0' + month;
+var dateString = day + '/' + month + '/' + year;
+clockElement.innerHTML = dateString + ' | ' + timeString;
+setTimeout(startLiveClock, 1000);
+}
+window.onload = function() {
+startLiveClock();
+};
+//]]>
+</script>
+
+
+
+<div class="video-wrapper">
+<h2 class="gallery-main-title">OUR VIDEO</h2>
+<div class="video-container">
+<video class="gallery-video-element" controls="controls">
+<source src="videos/vid1.mp4" type="video/mp4" />
+Your browser does not support the video tag.
+</video>
+</div>
+</div>
+
+<h2> OUR PHOTOS </h2>
+
+<div class="slider-wrapper">
+<button class="slide-btn prev-btn" onclick="document.getElementById('resSlider').scrollBy({left: -250, behavior: 'smooth'})">◀</button>
+
+<div class="square-showcase-slider" id="resSlider">
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/shu.jpg" alt="Picture 1" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/sofi2.jpg" alt="Picture 2" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/sofi.jpg" alt="Picture 3" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/shu2.jpg" alt="Pictures 4" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/yuni.jpg" alt="Picture 5" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/jihah.jpg" alt="Picture 6" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/sofi3.jpg" alt="Picture 7" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/yuni2.jpg" alt="Picture 8" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/shu3.jpg" alt="Picture 9" />
+</div>
+</a>
+</div>
+
+<div class="restaurant-group-box">
+<div class="square-frame">
+<img src="images/yuni1.jpg" alt="Picture 10" />
+</div>
+</a>
+</div>
+
+</div>
+
+<button class="slide-btn next-btn" onclick="document.getElementById('resSlider').scrollBy({left: 250, behavior: 'smooth'})">▶</button>
+</div>
+
+</div>
+
+
+<div class="disclaimer-area">
+<p class="copyright-text">© 2026 Wes Mangan. All Rights Reserved.</p>
+<p class="disclaimer-text">
+<strong>Disclaimer:</strong> This website is not the official website of Wes Mangan. 
+This website was developed for the purpose of IML254 Group Assignment
+</p>
+
+
+<p class="meta-info">
+Recommended Browser: Google Chrome, Mozilla Firefox | Resolution: 1920x1080 | Last Update: June 21, 2026
+</p>
+</div>
+</div>
+</body>
+</html>

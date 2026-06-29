@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="keywords" content="wes mangan, food, restaurant, traditional cuisine, Kedah" />
+<meta name="description" content="Wes Mangan 10 top restaurant in Kedah." />
+<meta name="author" content="Najihah Hussin, Zarith Sofea Kamarul Azwan, Nur Shuhadah Nor Azlan, Noor Fashah Aiyuni Noor Shah" />
+<title>Wes Mangan - About us</title>
+<link rel="stylesheet" type="text/css" href="style/aboutstyle.css" />
+</head>
+
+
+
+<body>
+<div id="main-wrapper">
+
+<div class="header-banner-container">
+<img src="images/hb1.png" alt="Wes Mangan Food Corporate Banner" class="main-header-banner" />
+</div>
+
+
+<div class="nav-bar">
+<a href="index.html" class="nav-link-item">Home</a>
+<a href="aboutus.html" class="nav-link-item active">About Us</a>
+
+<div class="dropdown">
+<button class="dropbtn">Restaurant ▼</button>
+<div class="dropdown-content">
+<a href="smt.html">Sedap Mee Tarik</a>
+<a href="kaknor.html">Kak Nor Mee Celup</a>
+<a href="baeshake.html">Baeshake</a>
+<a href="tehyeish.html">Tehyeish</a>
+<a href="nasiky.html">Nasi Kandar Yasmeen</a>
+<a href="ali.html">Ali's Western</a>
+<a href="mykori.html">MyKori</a>
+<a href="sushi.html">Sushi YA</a>
+<a href="din.html">Briyani Talam Hyderabad 2</a>
+<a href="udang.html">Nasi Ayam Panggang Abah</a>
+</div>
+</div>
+
+<a href="group.html" class="nav-link-item">Our Group</a>
+<a href="gallery.html" class="nav-link-item">Gallery</a>
+<a href="contact.html" class="nav-link-item">Contact Us</a>
+<span id="live-clock-display"></span>
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+function startLiveClock() {
+var clockElement = document.getElementById('live-clock-display');
+if (!clockElement) return;
+var now = new Date();
+var hours = now.getHours();
+var minutes = now.getMinutes();
+var seconds = now.getSeconds();
+var ampm = hours >= 12 ? 'PM' : 'AM';
+hours = hours % 12;
+hours = hours ? hours : 12;
+if (minutes < 10) minutes = '0' + minutes;
+if (seconds < 10) seconds = '0' + seconds;
+var timeString = hours + ':' + minutes + ':' + seconds + ' ' + ampm;
+var day = now.getDate();
+var month = now.getMonth() + 1;
+var year = now.getFullYear();
+if (day < 10) day = '0' + day;
+if (month < 10) month = '0' + month;
+var dateString = day + '/' + month + '/' + year;
+clockElement.innerHTML = dateString + ' | ' + timeString;
+setTimeout(startLiveClock, 1000);
+}
+window.onload = function() {
+startLiveClock();
+};
+//]]>
+</script>
+
+
+<div class="roles-section">
+<h2 class="roles-main-title">OUR ROLES</h2>
+<div class="roles-grid">
+<div class="role-card">
+<div class="role-image-box">
+<img src="images/fjihah.jpg" alt="Web Developer" />
+</div>
+<div class="role-tag">WEB DEVELOPER</div>
+<div class="role-name">NAJIHAH BINTI HUSSIN</div>
+</div>
+
+<div class="role-card">
+<div class="role-image-box">
+<img src="images/fsofi.jpg" alt="Editor" />
+</div>
+<div class="role-tag">EDITOR</div>
+<div class="role-name">ZARITH SOFEA BINTI KAMARUL AZWAN</div>
+</div>
+<div class="role-card">
+<div class="role-image-box">
+<img src="images/fshu.jpg" alt="Food Scouter and Tester" />
+</div>
+<div class="role-tag">FOOD SCOUTER &amp; TESTER</div>
+<div class="role-name">NUR SHUHADAH BINTI NOR AZLAN</div>
+</div>
+<div class="role-card">
+<div class="role-image-box">
+<img src="images/fyuni.jpg" alt="Videographer" />
+</div>
+<div class="role-tag">VIDEOGRAPHER</div>
+<div class="role-name">NOOR FASHAH AIYUNI BINTI NOOR SHAH</div>
+</div>
+</div>
+</div>
+
+
+<div class="hero-section">
+<h1 class="page-main-title">Corporate Objectives</h1>
+<div class="objective-grid">
+
+<div class="content-card objective-column">
+<div class="objective-icon">🎯</div>
+<h2>Academic Objectives</h2>
+<p>- Demonstrate practical skills in developing structured, multi-page websites using XHTML</p>
+<p>- Apply semantic design and styling conventions using an External CSS stylesheet </p>
+<p>- To understand the Web Development Life Cycle (WDLC) by taking a website from the planning and analysis stages to a live release on GitHub</p>
+</div>
+
+<div class="content-card objective-column">
+<div class="objective-icon">🚀</div>
+<h2>Core Objectives</h2>
+<p>- Introduce various foods to the public and make information about food more accessible </p>
+<p>- Support and promote local business by giving them more exposure to a wider audience </p>
+<p>- Increase awareness and appreciation of food culture among people</p>
+</div>
+
+</div>
+</div>
+
+
+<div class="disclaimer-area">
+<p class="copyright-text">© 2026 Wes Mangan. All Rights Reserved.</p>
+<p class="disclaimer-text">
+<strong>Disclaimer:</strong> This website is not the official website of Wes Mangan. 
+This website was developed for the purpose of IML254 Group Assignment
+</p>
+<p class="meta-info">
+Recommended Browser: Google Chrome, Mozilla Firefox | Resolution: 1920x1080 | Last Update: June 21, 2026
+</p>
+</div>
+</div>
+
+
+
+
+</body>
+</html>
